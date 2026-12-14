@@ -3,6 +3,7 @@
  • More Interests: math, metaphysical philo
  • Passions: Art & Fashion
  • Looking for: quant & trading in sg/hk/sh/nyc
+ 
 目前研究/工作方向：
  • Machine Learning and its Applications in Finance
  • Market Microstructure and Algorithmic Trading
