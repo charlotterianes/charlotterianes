@@ -1,5 +1,13 @@
 ## 你好，我是小尹! :)
-
+ • Interests: cross-asset structuring, exotic derivatives, options trading for commodities & fx, web3 & crypto
+ • More Interests: math, metaphysical philo
+ • Passions: Art & Fashion
+ • Looking for: quant & trading in sg/hk/sh/nyc
+目前研究/工作方向：
+ • Machine Learning and its Applications in Finance
+ • Market Microstructure and Algorithmic Trading
+ • Quantitative Trading Strategies for Cryptocurrencies
+ • C++ Applications in Financial Engineering
 <!--
 **charlotterianes/charlotterianes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
